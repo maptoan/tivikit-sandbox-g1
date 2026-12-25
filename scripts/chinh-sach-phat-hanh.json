@@ -1,9 +1,9 @@
 {
- "repository": "maptoan/tivikit",
+ "repository": "maptoan/tivikit-sandbox-g1",
  "ref": "refs/heads/main",
  "environment": "phat-hanh",
  "package": "vn.tivikit",
- "signer_sha256": "d61202648ef473769fe6f976c611db69bb7770a1190c016f1a194d899b7a372b",
+ "signer_sha256": "b3fa16ce3421823740d66bc501d091ee665248eb234a45e09cac65cadf86e960",
  "assets_release": [
   "MTVkit-{ban}.apk",
   "MTVkit-{ban}.apk.sha256",
