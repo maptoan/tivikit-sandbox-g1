@@ -119,8 +119,8 @@
  },
  "signer_cu_repo": "ec4c282ecefa87e7e959d44de052ccb047a8164c383ff39341d910d85af6f653",
  "neo_home": {
-  "tvhome.apk": "3809ef447e8a281758709cc6b98a900f39391740c008a48ceee3cc81a67266c8",
-  "tvhome-xiaomi.apk": "03e8ea49034dc023fa7ffe103b8f830267549466fea35c49c024a4fcb73552d6",
+  "tvhome.apk": "a41252444ec7a2c5bfc415a7f3efb227d823403e536556d81bf9db61594e7b4a",
+  "tvhome-xiaomi.apk": "196d31b188e9d0796e57d9ddf5b0e0da0fafba4ce6989bcdc81c842d4c594a4b",
   "nguon": "Trích assets/ từ MTVkit-1.27.3.apk của release v1.27.3 đã công bố (digest sha256:a036c839ebe8d7ffe31a13c8e8395ac1837de7c18ecd4f443f2773fcc6f6150b), đo 25/12/2026. Neo hết hiệu lực khi asset Home đổi/ký lại có chủ đích; cập nhật chỉ bằng PR riêng sau G2 kèm căn cứ đo lại."
  },
  "upstream_mau": {
